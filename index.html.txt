@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Azure Static Web App</title>
+</head>
+<body>
+<h1>Hello Azure DevOps 🚀</h1>
+<p>This is my static web app deployed using Azure.</p>
+</body>
+</html>
